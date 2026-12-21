@@ -479,13 +479,19 @@ document.addEventListener('keydown', e => {
 
 const QUOTES_DATA = [
   {en:'We protect those who cannot protect themselves.',pt:'Protegemos aqueles que não conseguem se proteger.',char:'Allison',season:'Código dos Argent'},
-  {en:'Be your own anchor.',pt:'Seja sua própria âncora.',char:'Derek',season:'Temporada 3'},
-  {en:'Not all monsters do monstrous things.',pt:'Nem todos os monstros fazem coisas monstruosas.',char:'Lydia',season:'Temporada 3'},
-  {en:'Chaos has come again.',pt:'O caos voltou.',char:'Stiles',season:'Void Stiles — T3B'},
-  {en:"I'm still figuring out this whole wolf thing.",pt:'Ainda estou descobrindo essa coisa toda de lobisomem.',char:'Scott',season:'Temporada 1'},
-  {en:'Everyone has a story. This is yours.',pt:'Todo mundo tem uma história. Essa é a sua.',char:'Deaton',season:'Emissário'},
-  {en:"I'm the alpha. I'm always the alpha.",pt:'Sou o Alfa. Sempre serei o Alfa.',char:'Peter',season:'Temporada 1'},
-  {en:'The only way you get through hell is to keep moving.',pt:'A única forma de atravessar o inferno é continuar em movimento.',char:'Stiles',season:'Temporada 5'}
+  {en:'Be your own anchor.',pt:'Seja sua própria âncora.',char:'Melissa',season:'Temporada 3'},
+  {en:'Not all monsters do monstrous things.',pt:'Nem todos os monstros fazem coisas monstruosas.',char:'Lydia',season:'Temporada 4'},
+  {en:'Chaos has come again.',pt:'O caos voltou.',char:'Nogitsune',season:'Void Stiles — T3B'},
+  {en:'My anchor was Allison. I don\'t have Allison anymore.',pt:'Minha âncora era a Allison. Eu não tenho mais a Allison.',char:'Scott',season:'Temporada 3'},
+  {en:'In this town, there\'s always something more.',pt:'Nesta cidade, sempre tem algo a mais.',char:'Derek',season:'Temporada 3'},
+  {en:'I am the alpha. I\'ve always been the alpha!',pt:'Eu sou o Alfa. Sempre fui o Alfa!',char:'Peter',season:'Temporada 3'},
+  {en:'If you\'re going through hell, keep going.',pt:'Se você está atravessando o inferno, continue andando.',char:'Morrell',season:'Temporada 2'},
+  {en:'Be a Werewolf, not a Teen Wolf.',pt:'Seja um lobisomem, não um Teen Wolf.',char:'Stiles',season:'Temporada 1'},
+  {en:"I'm the alpha now.",pt:'Agora eu sou o Alfa.',char:'Derek',season:'Temporada 1'},
+  {en:'I am Death, Destroyer of Worlds! I am the Demon Wolf!',pt:'Eu sou a Morte, o Destruidor de Mundos! Eu sou o Lobo Demônio!',char:'Deucalion',season:'Temporada 3'},
+  {en:'You fall in love more than once.',pt:'A gente se apaixona mais de uma vez.',char:'Melissa',season:'Temporada 3'},
+  {en:'Three things cannot be long hidden: the sun, the moon, the truth.',pt:'Três coisas não podem ser escondidas por muito tempo: o sol, a lua e a verdade.',char:'Satomi',season:'Mantra da alcateia — T4'},
+  {en:'The bite is a gift.',pt:'A mordida é um presente.',char:'Derek',season:'Temporada 1'}
 ];
 
 function buildQuotes() {
@@ -513,6 +519,17 @@ function buildQuotes() {
     toast.className = 'quote-toast';
     document.body.appendChild(toast);
   }
+}
+
+function moveQuotes(dir) {
+  const g = document.getElementById('quotesGrid');
+  const card = g && g.querySelector('.quote-card');
+  if (!card) return;
+  const end = g.scrollWidth - g.clientWidth;
+  let x = g.scrollLeft + dir * (card.offsetWidth + 16);
+  if (dir > 0 && g.scrollLeft >= end - 4) x = 0;
+  if (dir < 0 && g.scrollLeft <= 4) x = end;
+  g.scrollTo({ left: x, behavior: 'smooth' });
 }
 
 function showToast(msg) {

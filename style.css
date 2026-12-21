@@ -731,7 +731,9 @@ footer span { color: var(--ember); }
 .quote-card[data-char="Derek"]   { --qglow: rgba(139,106,170,.12); }
 .quote-card[data-char="Allison"] { --qglow: rgba(94,207,168,.1); }
 .quote-card[data-char="Lydia"]   { --qglow: rgba(200,68,10,.1); }
-.quote-card[data-char="Deaton"]  { --qglow: rgba(138,176,216,.1); }
+.quote-card[data-char="Melissa"] { --qglow: rgba(138,176,216,.1); }
+.quote-card[data-char="Morrell"] { --qglow: rgba(94,207,168,.1); }
+.quote-card[data-char="Nogitsune"] { --qglow: rgba(201,150,58,.12); }
 .quote-card[data-char="Peter"]   { --qglow: rgba(200,52,42,.12); }
 
 #quoteCanvas { display: none; }
@@ -754,3 +756,11 @@ footer span { color: var(--ember); }
   .bast-grid  { grid-template-columns: 1fr; }
   .wrap       { padding: 48px 18px; }
 }
+.quote-card[data-char="Deucalion"] { --qglow: rgba(200,52,42,.12); }
+.quote-card[data-char="Satomi"] { --qglow: rgba(138,176,216,.1); }
+
+/* ── CARROSSEL DE FRASES ── */
+.quotes-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; scrollbar-width: none; }
+.quotes-grid::-webkit-scrollbar { display: none; }
+.quotes-grid .quote-card { flex: 0 0 min(320px, 85%); scroll-snap-align: start; }
+.quotes-nav { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }
