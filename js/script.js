@@ -1,6 +1,4 @@
-/* ══════════════════════════════════════════
-   TEEN WOLF FÃS — script.js  (CORRIGIDO v2)
-   ══════════════════════════════════════════ */
+/* TEEN WOLF FÃS — script.js */
 
 /* ── IMAGENS ── */
 const CHAR_IMGS = {
@@ -23,10 +21,10 @@ const ACTOR_IMGS = {
 
 /* ── DATA ── */
 const ABOUT = [
-  {icon:'🎬',title:'A Série',body:'Teen Wolf é uma série americana de drama sobrenatural criada por Jeff Davis, baseada no filme de 1985. Exibida na MTV entre 2011 e 2017, com 6 temporadas e 100 episódios.',tag:'Drama Sobrenatural'},
-  {icon:'🌙',title:'O Enredo',body:'Scott McCall é mordido por um lobisomem e sua vida muda para sempre. Ele precisa equilibrar a escola, os amigos e um mundo sobrenatural que a maioria das pessoas nem sabe que existe.',tag:'Lobisomens & Magia'},
-  {icon:'🏙️',title:'Beacon Hills',body:'Cidade fictícia da Califórnia que atua como um nexo de energia sobrenatural, atraindo lobisomens, banshees, kitsunes, druidas e outras criaturas ao longo de séculos.',tag:'Nexo Sobrenatural'},
-  {icon:'🏆',title:'Legado',body:'Em 2023, um longa-metragem de continuação foi lançado no Paramount+, reunindo parte do elenco original para um último confronto épico em Beacon Hills.',tag:'Teen Wolf: The Movie'}
+  {title:'A Série',body:'Teen Wolf é uma série americana de drama sobrenatural criada por Jeff Davis, baseada no filme de 1985. Exibida na MTV entre 2011 e 2017, com 6 temporadas e 100 episódios.',tag:'Drama Sobrenatural'},
+  {title:'O Enredo',body:'Scott McCall é mordido por um lobisomem e sua vida muda para sempre. Ele precisa equilibrar a escola, os amigos e um mundo sobrenatural que a maioria das pessoas nem sabe que existe.',tag:'Lobisomens & Magia'},
+  {title:'Beacon Hills',body:'Cidade fictícia da Califórnia que atua como um nexo de energia sobrenatural, atraindo lobisomens, banshees, kitsunes, druidas e outras criaturas ao longo de séculos.',tag:'Nexo Sobrenatural'},
+  {title:'Legado',body:'Em 2023, um longa-metragem de continuação foi lançado no Paramount+, reunindo parte do elenco original para mais um confronto em Beacon Hills.',tag:'Teen Wolf: The Movie'}
 ];
 
 const TIMELINE = [
@@ -83,37 +81,37 @@ const TIMELINE = [
 ];
 
 const CHARS = [
-  {n:'Scott McCall',e:'Lobisomem · Alfa Verdadeiro',h:'Força, cura acelerada, sentidos aguçados',rl:'Stiles, Allison, Kira, Liam',ar:'Do calouro mordido ao líder da própria matilha.',r:'Protagonista / Alfa Verdadeiro',av:'🐺',pw:'Lobisomem Alfa',d:'O primeiro Alfa Verdadeiro em séculos — conquistou o poder pelo caráter, não pela força ou violência. Sua empatia é tanto sua maior força quanto sua maior vulnerabilidade.'},
-  {n:'Stiles Stilinski',e:'Humano',h:'Investigação e raciocínio rápido',rl:'Scott, Lydia, Xerife Stilinski',ar:'Possuído pelo Nogitsune (3B) e levado pela Caçada Selvagem (6A).',r:'Melhor Amigo / Estrategista e Protagonista',av:'⚡',pw:'Inteligência Suprema',d:'O único humano da matilha por muito tempo. Seu intelecto e determinação salvaram Beacon Hills inúmeras vezes — geralmente antes que alguém soubesse do perigo.'},
-  {n:'Lydia Martin',e:'Banshee',h:'Pressente mortes; grito sobrenatural',rl:'Stiles, Allison, Jackson',ar:'Descobre e aprende a usar seus poderes.',r:'Banshee',av:'👸',pw:'Presságio da Morte',d:'Inicialmente a popular da escola, Lydia é na verdade uma Banshee: capaz de prever mortes, localizar corpos e sentir o sobrenatural com precisão assustadora.'},
-  {n:'Derek Hale',e:'Lobisomem',h:'Força, cura, transformação completa em lobo',rl:'Peter, Cora, Scott',ar:'De Alfa a Beta: abre mão do posto para salvar Cora.',r:'Lobisomem / Ex-Alfa',av:'🌑',pw:'Lobisomem Hale',d:'Sobrevivente do incêndio que matou sua família. Sombrio e carregado de culpa, Derek eventualmente renuncia seus poderes voluntariamente — um ato de pura humanidade.'},
-  {n:'Allison Argent',e:'Humana · caçadora',h:'Arco e flecha, combate',rl:'Scott, Chris Argent, Lydia',ar:'Reescreve o código da família. Morre na 3B.',r:'Caçadora de Elite',av:'🏹',pw:'Mestre em Arqueria',d:'Descendente de uma dinastia de caçadores, Allison redefiniu o código da família para proteger inocentes. Uma das maiores heroínas da série até sua morte trágica.'},
-  {n:'Kira Yukimura',e:'Kitsune do trovão',h:'Eletricidade, katana',rl:'Scott, Noshiko',ar:'Aprende a controlar a raposa interior.',r:'Kitsune Trovão',av:'🦊',pw:'Raposa Elétrica',d:'De origem japonesa, Kira é uma Kitsune Trovão cujos poderes elétricos foram essenciais na luta contra o Nogitsune. Sua jornada de autoconhecimento marca toda a T3B e T4.'},
-  {n:'Liam Dunbar',e:'Lobisomem · Beta',h:'Força e cura',rl:'Scott, Mason, Hayden',ar:'Mordido por Scott na 4ª temporada.',r:'Beta de Scott',av:'💙',pw:'Beta de Scott',d:'Primeiro membro transformado por Scott. Liam sofre de Transtorno Explosivo Intermitente, tornando o controle sobrenatural um desafio constante.'},
-  {n:'Malia Tate',e:'Werecoyote',h:'Sentidos e força',rl:'Scott, Stiles, Peter',ar:'Reaprende a viver como humana.',r:'Werecoyote',av:'🦡',pw:'Coyote Sobrenatural',d:'Passou anos como coiote após um acidente. Brutalmente honesta e instintiva, Malia luta para se readaptar ao mundo humano carregando enorme culpa.'}
+  {n:'Scott McCall',e:'Lobisomem · Alfa Verdadeiro',h:'Força, cura acelerada, sentidos aguçados',rl:'Stiles, Allison, Kira, Liam',ar:'Do calouro mordido ao líder da própria matilha.',r:'Protagonista / Alfa Verdadeiro',pw:'Lobisomem Alfa',d:'O primeiro Alfa Verdadeiro em séculos — conquistou o poder pelo caráter, não pela força ou violência. Sua empatia é tanto sua maior força quanto sua maior vulnerabilidade.'},
+  {n:'Stiles Stilinski',e:'Humano',h:'Investigação e raciocínio rápido',rl:'Scott, Lydia, Xerife Stilinski',ar:'Possuído pelo Nogitsune (3B) e levado pela Caçada Selvagem (6A).',r:'Melhor Amigo / Estrategista e Protagonista',pw:'Inteligência Suprema',d:'O único humano da matilha por muito tempo. Seu intelecto e determinação salvaram Beacon Hills inúmeras vezes — geralmente antes que alguém soubesse do perigo.'},
+  {n:'Lydia Martin',e:'Banshee',h:'Pressente mortes; grito sobrenatural',rl:'Stiles, Allison, Jackson',ar:'Descobre e aprende a usar seus poderes.',r:'Banshee',pw:'Presságio da Morte',d:'Inicialmente a popular da escola, Lydia é na verdade uma Banshee: capaz de prever mortes, localizar corpos e sentir o sobrenatural com precisão assustadora.'},
+  {n:'Derek Hale',e:'Lobisomem',h:'Força, cura, transformação completa em lobo',rl:'Peter, Cora, Scott',ar:'De Alfa a Beta: abre mão do posto para salvar Cora.',r:'Lobisomem / Ex-Alfa',pw:'Lobisomem Hale',d:'Sobrevivente do incêndio que matou sua família. Sombrio e carregado de culpa, Derek eventualmente renuncia seus poderes voluntariamente — um ato de pura humanidade.'},
+  {n:'Allison Argent',e:'Humana · caçadora',h:'Arco e flecha, combate',rl:'Scott, Chris Argent, Lydia',ar:'Reescreve o código da família. Morre na 3B.',r:'Caçadora de Elite',pw:'Mestre em Arqueria',d:'Descendente de uma dinastia de caçadores, Allison redefiniu o código da família para proteger inocentes. Uma das maiores heroínas da série até sua morte trágica.'},
+  {n:'Kira Yukimura',e:'Kitsune do trovão',h:'Eletricidade, katana',rl:'Scott, Noshiko',ar:'Aprende a controlar a raposa interior.',r:'Kitsune Trovão',pw:'Raposa Elétrica',d:'De origem japonesa, Kira é uma Kitsune Trovão cujos poderes elétricos foram essenciais na luta contra o Nogitsune. Sua jornada de autoconhecimento marca toda a T3B e T4.'},
+  {n:'Liam Dunbar',e:'Lobisomem · Beta',h:'Força e cura',rl:'Scott, Mason, Hayden',ar:'Mordido por Scott na 4ª temporada.',r:'Beta de Scott',pw:'Beta de Scott',d:'Primeiro membro transformado por Scott. Liam sofre de Transtorno Explosivo Intermitente, tornando o controle sobrenatural um desafio constante.'},
+  {n:'Malia Tate',e:'Werecoyote',h:'Sentidos e força',rl:'Scott, Stiles, Peter',ar:'Reaprende a viver como humana.',r:'Werecoyote',pw:'Coyote Sobrenatural',d:'Passou anos como coiote após um acidente. Brutalmente honesta e instintiva, Malia luta para se readaptar ao mundo humano carregando enorme culpa.'}
 ];
 
 const BAST = [
-  {n:'01',t:'Tyler Posey',actor:'Tyler Posey',p:'Interpreta Scott McCall. Foi o único ator a aparecer em todos os 100 episódios da série original, além do filme de 2023. Seu compromisso com o papel é lendário.',tag:'Scott McCall'},
-  {n:'02',t:"Dylan O'Brien",actor:"Dylan O'Brien",p:'Vive o icônico Stiles Stilinski. Sofreu um grave acidente de set durante filmagens de Maze Runner em 2016, adiando a produção da T6. Seu retorno foi celebrado mundialmente.',tag:'Stiles Stilinski'},
+  {n:'01',t:'Tyler Posey',actor:'Tyler Posey',p:'Interpreta Scott McCall. Foi o único ator a aparecer em todos os 100 episódios da série original, além do filme de 2023. ',tag:'Scott McCall'},
+  {n:'02',t:"Dylan O'Brien",actor:"Dylan O'Brien",p:'Vive Stiles Stilinski. Em 2016, sofreu um acidente grave no set de Maze Runner: A Cura Mortal; na 6ª temporada, apareceu menos.',tag:'Stiles Stilinski'},
   {n:'03',t:'Holland Roden',actor:'Holland Roden',p:'Interpreta Lydia Martin.',tag:'Lydia Martin'},
   {n:'04',t:'Tyler Hoechlin',actor:'Tyler Hoechlin',p:'Derek Hale. Saiu da série regular na T4 por vontade própria. Hoje é reconhecido mundialmente como o Superman no Arrowverse da DC na série Superman & Lois.',tag:'Derek Hale'},
   {n:'05',t:'Locações Reais',actor:null,p:'A história se passa em Beacon Hills, cidade fictícia da Califórnia.',tag:'Behind the Scenes'},
-  {n:'06',t:'Trilha Sonora Icônica',actor:null,p:'Teen Wolf é famosa pela trilha alternativa. Músicas de Hozier, Daughter, Of Monsters and Men e Crystal Castles acompanharam cenas que marcaram gerações de fãs.',tag:'Soundtrack'}
+  {n:'06',t:'Trilha sonora',actor:null,p:'Teen Wolf é famosa pela trilha alternativa. Músicas de Hozier, Daughter, Of Monsters and Men e Crystal Castles acompanharam cenas que marcaram gerações de fãs.',tag:'Soundtrack'}
 ];
 
 const EGGS = [
-    {icon:'🎨',title:'Cores dos Olhos',body:'Os olhos dos lobisomens codificam seu passado: amarelo = padrão; azul = matou um inocente; vermelho = Alfa. Um sistema visual criado pelo Jeff Davis e mantido rigorosamente.'},
-  {icon:'🌿',title:'O Triskelion Hale',body:'O símbolo da família Hale aparece discretamente em paredes, roupas e objetos durante toda a série, mesmo em cenas sem relação direta com a família.'},
-  {icon:'📚',title:'Pesquisa Mitológica Real',body:'O Nogitsune é baseado no Kitsune do folclore japonês. A equipe consultou textos originais em japonês e trabalhou com consultores culturais para representar a criatura com precisão.'}
+    {title:'Cores dos Olhos',body:'Os olhos dos lobisomens codificam seu passado: amarelo = padrão; azul = matou um inocente; vermelho = Alfa. Um sistema visual criado pelo Jeff Davis e mantido rigorosamente.'},
+  {title:'O Triskelion Hale',body:'O símbolo da família Hale aparece discretamente em paredes, roupas e objetos durante toda a série, mesmo em cenas sem relação direta com a família.'},
+  {title:'Pesquisa Mitológica Real',body:'O Nogitsune é baseado no Kitsune do folclore japonês. A equipe consultou textos originais em japonês e trabalhou com consultores culturais para representar a criatura com precisão.'}
 ];
 
 const DIARY = [
-  {who:'Scott McCall',av:'🐺',date:'Outubro, Ano 1',quote:'"Ser um lobisomem não é uma maldição. É parte de quem eu sou."',body:'Hoje entendi que não preciso escolher entre ser humano e sobrenatural. Posso ser os dois. Allison me ajudou a ver isso. A matilha está crescendo — e com ela, minha responsabilidade.'},
-  {who:'Stiles Stilinski',av:'⚡',date:'Novembro, Ano 3',quote:'"Às vezes ser o único humano é a maior vantagem do grupo."',body:'Enquanto todos confiam nos poderes, eu confio no meu cérebro. E hoje isso fez toda a diferença. Pesquisei o suficiente para encontrar a fraqueza do Nogitsune. Existe sempre uma solução.'},
-  {who:'Lydia Martin',av:'👸',date:'Setembro, Ano 2',quote:'"Eu ouvi algo que ninguém mais ouve. Alguém vai morrer esta noite."',body:'Os gritos não param. Não importa o que eu faça — eles voltam. A Sra. Morrell disse que o que sinto é um dom ancestral. Difícil enxergar assim quando o dom te acorda às 3h.'},
-  {who:'Derek Hale',av:'🌑',date:'Data desconhecida',quote:'"Confiar é um luxo que um lobisomem não pode se dar."',body:'A família Hale morreu por confiar nas pessoas erradas. Não vou cometer o mesmo erro. Mas Scott é diferente de tudo que já vi. Talvez eu precise confiar nele.'},
-  {who:'Allison Argent',av:'🏹',date:'Primavera, Ano 2',quote:'"Nascemos caçadores. Mas escolhemos o que caçamos."',body:'Minha família caça sobrenaturais há séculos. Mas aprendi que nem todo sobrenatural é monstro — e nem todo humano é inocente. O código precisa mudar. Eu vou mudá-lo.'}
+  {who:'Scott McCall',date:'Outubro, Ano 1',quote:'"Ser um lobisomem não é uma maldição. É parte de quem eu sou."',body:'Hoje entendi que não preciso escolher entre ser humano e sobrenatural. Posso ser os dois. Allison me ajudou a ver isso. A matilha está crescendo — e com ela, minha responsabilidade.'},
+  {who:'Stiles Stilinski',date:'Novembro, Ano 3',quote:'"Às vezes ser o único humano é a maior vantagem do grupo."',body:'Enquanto todos confiam nos poderes, eu confio no meu cérebro. E hoje isso fez toda a diferença. Pesquisei o suficiente para encontrar a fraqueza do Nogitsune. Existe sempre uma solução.'},
+  {who:'Lydia Martin',date:'Setembro, Ano 2',quote:'"Eu ouvi algo que ninguém mais ouve. Alguém vai morrer esta noite."',body:'Os gritos não param. Não importa o que eu faça — eles voltam. A Sra. Morrell disse que o que sinto é um dom ancestral. Difícil enxergar assim quando o dom te acorda às 3h.'},
+  {who:'Derek Hale',date:'Data desconhecida',quote:'"Confiar é um luxo que um lobisomem não pode se dar."',body:'A família Hale morreu por confiar nas pessoas erradas. Não vou cometer o mesmo erro. Mas Scott é diferente de tudo que já vi. Talvez eu precise confiar nele.'},
+  {who:'Allison Argent',date:'Primavera, Ano 2',quote:'"Nascemos caçadores. Mas escolhemos o que caçamos."',body:'Minha família caça sobrenaturais há séculos. Mas aprendi que nem todo sobrenatural é monstro — e nem todo humano é inocente. O código precisa mudar. Eu vou mudá-lo.'}
 ];
 
 const MAP_PINS = [
@@ -179,9 +177,6 @@ function buildIndex() {
   buildMap();
   buildEggs();
   renderFact();
-  buildHeroGrid();
-  buildTcinTimeline();
-  buildQuotes();
   window.addEventListener('scroll', navScroll);
 }
 
@@ -193,7 +188,7 @@ function buildAbout() {
   const el = document.getElementById('aboutCards');
   if (!el) return;
   el.innerHTML = ABOUT.map(c => `
-    <div class="card-item"><div class="ci-icon">${c.icon}</div>
+    <div class="card-item">
     <h3>${c.title}</h3><p>${c.body}</p><span class="ci-tag">${c.tag}</span></div>`).join('');
 }
 
@@ -210,7 +205,7 @@ function buildChars() {
   el.innerHTML = CHARS.map((c, i) => {
     const img = CHAR_IMGS[c.n];
     return `<div tabindex="0" role="button" onkeydown="if(event.key==='Enter')this.click()" class="char-card" onclick="toggleChar(${i})" id="cc${i}">
-      ${img ? `<div class="ch-photo"><img src="${img}" alt="${c.n}" loading="lazy"/></div>` : `<div class="ch-av">${c.av}</div>`}
+      ${img ? `<div class="ch-photo"><img src="${img}" alt="${c.n}" loading="lazy"/></div>` : `<div class="ch-photo"></div>`}
       <div class="ch-name">${c.n}</div>
       <div class="ch-role">${c.r}</div>
       <span class="ch-power">${c.pw}</span>
@@ -241,8 +236,7 @@ function buildDiary() {
   if (!el) return;
   el.innerHTML = DIARY.map(d => `
     <div class="di-entry">
-      <div class="di-meta"><div class="di-av">${d.av}</div>
-      <div><div class="di-who">${d.who}</div><div class="di-date">${d.date}</div></div></div>
+      <div class="di-meta"><div class="di-who">${d.who}</div><div class="di-date">${d.date}</div></div>
       <blockquote class="di-quote">${d.quote}</blockquote>
       <div class="di-body">${d.body}</div>
     </div>`).join('');
@@ -252,10 +246,10 @@ function buildMap() {
   const el = document.getElementById('mapPins');
   if (!el) return;
   el.innerHTML = MAP_PINS.map(p => `
-    <div class="map-pin" style="left:${p.x}%;top:${p.y}%" onclick="showPopup('${p.id}',event)">
-      <div class="pin-dot" style="color:${p.c};background:${p.c}33"></div>
+    <button class="map-pin" style="left:${p.x}%;top:${p.y}%" onclick="showPopup('${p.id}',event)">
+      <div class="pin-dot" style="color:${p.c}"></div>
       <div class="pin-label">${p.l}</div>
-    </div>`).join('');
+    </button>`).join('');
 }
 
 function showPopup(id, e) {
@@ -263,11 +257,13 @@ function showPopup(id, e) {
   const popup = document.getElementById('mapPopup');
   const rect = document.getElementById('mapArea').getBoundingClientRect();
   const pinRect = e.currentTarget.getBoundingClientRect();
-  popup.style.left = (pinRect.left - rect.left) + 'px';
-  popup.style.top  = (pinRect.top  - rect.top + 20) + 'px';
   document.getElementById('popTitle').textContent = p.t;
   document.getElementById('popBody').textContent  = p.b;
   popup.classList.add('show');
+  // mantém o balão dentro do mapa
+  const x = pinRect.left - rect.left, y = pinRect.bottom - rect.top + 6;
+  popup.style.left = Math.max(8, Math.min(x, rect.width - popup.offsetWidth - 8)) + 'px';
+  popup.style.top  = Math.max(8, Math.min(y, rect.height - popup.offsetHeight - 8)) + 'px';
   e.stopPropagation();
 }
 
@@ -278,7 +274,7 @@ function buildEggs() {
   const el = document.getElementById('eggGrid');
   if (!el) return;
   el.innerHTML = EGGS.map(e => `
-    <div class="card-item"><div class="ci-icon">${e.icon}</div>
+    <div class="card-item">
     <h3>${e.title}</h3><p>${e.body}</p></div>`).join('');
 }
 
@@ -292,16 +288,6 @@ function renderFact() {
 
 function nextFact() { factIdx = (factIdx + 1) % FACTS.length; renderFact(); }
 function prevFact() { factIdx = (factIdx - 1 + FACTS.length) % FACTS.length; renderFact(); }
-
-function buildHeroGrid() {
-  const gl = document.getElementById('hgl');
-  if (!gl) return;
-  for (let i = 0; i < 8; i++) {
-    const s = document.createElement('span');
-    s.style.top = (i * 14 + 4) + '%';
-    gl.appendChild(s);
-  }
-}
 
 /* ── NAV ── */
 function navScroll() {
@@ -331,103 +317,64 @@ function toggleTheme() {
   try { localStorage.setItem('tw-theme', isDark ? 'light' : 'dark'); } catch (e) {}
 }
 
-/* ── CUSTOM CURSOR ──
-   FIX: o elemento já existe no HTML — apenas movemos e alternamos .active.
-   Não criamos o elemento via JS para evitar duplicação.
-─────────────────────────────────────────────── */
-const cursor = document.getElementById('cursor');
-
-document.addEventListener('mousemove', e => {
-  if (!cursor) return;
-  cursor.style.left = e.clientX + 'px';
-  cursor.style.top  = e.clientY + 'px';
-});
-
-function bindCursorHover() {
-  document.querySelectorAll('a, button, .char-card, .card-item, .map-pin').forEach(el => {
-    el.addEventListener('mouseenter', () => cursor && cursor.classList.add('active'));
-    el.addEventListener('mouseleave', () => cursor && cursor.classList.remove('active'));
-  });
-}
-
-window.addEventListener('load', bindCursorHover);
-
 /* ══════════════════════════════════════════════════
    TIMELINE CINEMATOGRÁFICA
 ══════════════════════════════════════════════════ */
 
 const TCIN_DATA = [
   {
-    season: 'Temporada 1',
+    season: 'Temporada 1', num: '1',
     year: '2011',
-    emoji: '🌕',
-    gradStart: '#1a0a00',
-    gradEnd: '#2a1000',
     title: 'A Mordida que Mudou Tudo',
-    threat: '⚠ Ameaça: O Alfa',
+    threat: 'Ameaça: O Alfa',
     desc: 'Scott McCall é mordido na floresta por um lobisomem Alfa desconhecido. Em segundos, sua vida ordinária em Beacon Hills se transforma para sempre. Stiles, seu melhor amigo, mergulha junto no caos sobrenatural.',
     chars: ['Scott McCall', 'Stiles Stilinski', 'Allison Argent', 'Derek Hale', 'Lydia Martin', 'O Alfa'],
-    highlight: '"Nenhum monstro nasce monstro — algo o transforma." A T1 estabelece o tom moral de toda a série.'
+    highlight: 'Fixa a pergunta que volta em toda a série: o que transforma alguém em monstro.'
   },
   {
-    season: 'Temporada 2',
+    season: 'Temporada 2', num: '2',
     year: '2012',
-    emoji: '🐍',
-    gradStart: '#001a0a',
-    gradEnd: '#00150a',
     title: 'O Kanima Desperta',
-    threat: '⚠ Ameaça: Kanima',
+    threat: 'Ameaça: Kanima',
     desc: 'Uma criatura serpentina com veneno paralisante aterroriza Beacon Hills. Jackson Whittemore descobre que sua transformação deu errado — ele não é um lobisomem, mas algo mais antigo e sombrio. Os segredos mortais da família Argent vêm à tona.',
     chars: ['Scott', 'Stiles', 'Derek', 'Jackson', 'Allison', 'Gerard Argent'],
-    highlight: 'O Kanima só existe quando alguém não consegue aceitar a si mesmo — uma das metáforas mais ricas da série.'
+    highlight: 'O Kanima procura um mestre porque o hospedeiro ainda não sabe quem é.'
   },
   {
-    season: 'Void Stiles',
-    year: '2013',
-    emoji: '👁',
-    gradStart: '#0a000a',
-    gradEnd: '#150015',
+    season: 'Temporada 3B', num: '3B',
+    year: '2014',
     title: 'O Nogitsune Toma Controle',
-    threat: '⚠ Ameaça: Nogitsune',
+    threat: 'Ameaça: Nogitsune',
     desc: "Um espírito demoníaco japonês — o Nogitsune — possui o corpo de Stiles. O único humano da matilha se torna a maior ameaça que Beacon Hills já enfrentou. Dylan O'Brien entrega a performance mais aclamada de toda a série em cenas duplas memoráveis.",
     chars: ['Stiles / Nogitsune', 'Scott', 'Lydia', 'Allison', 'Oni', 'Kira Yukimura'],
-    highlight: '"Chaos has come again." — A frase que define o arco mais sombrio e premiado da série, T3B.'
+    highlight: 'O arco mais sombrio: o inimigo usa o rosto de quem a matilha mais confia.'
   },
   {
-    season: 'Temporada 4',
+    season: 'Temporada 4', num: '4',
     year: '2014',
-    emoji: '💀',
-    gradStart: '#1a1000',
-    gradEnd: '#150c00',
     title: 'Deadpool — Preço por Cabeça',
-    threat: '⚠ Ameaça: O Deadpool',
+    threat: 'Ameaça: O Deadpool',
     desc: 'Uma lista cifrada de sobrenaturais com preços em dólares circula pela cidade. Kate Argent retorna transformada em Werejaguar. Berserkers astecas dominam o arsenal de La Iglesia. Dinheiro e vingança se tornam as maiores ameaças.',
     chars: ['Scott', 'Derek', 'Liam Dunbar', 'Malia Tate', 'Kate Argent', 'Peter Hale'],
-    highlight: 'A T4 introduz Liam — o primeiro Beta transformado por Scott — e aprofunda o legado da família Hale.'
+    highlight: 'Liam, o primeiro Beta de Scott, muda o peso de ser Alfa.'
   },
   {
-    season: 'Dread Doctors',
+    season: 'Dread Doctors', num: '5',
     year: '2015',
-    emoji: '⚗️',
-    gradStart: '#001015',
-    gradEnd: '#000d12',
     title: 'Experimentos Proibidos',
-    threat: '⚠ Ameaça: Dread Doctors',
+    threat: 'Ameaça: Dread Doctors',
     desc: 'Cientistas sobrenaturais com capacetes vitorianos criam "quimeras" — humanos com DNA de duas criaturas implantado à força. A maioria não sobrevive ao processo. Theo Raeken infiltra a matilha para os Doutores, dividindo o grupo.',
     chars: ['Scott', 'Stiles', 'Lydia', 'Liam', 'Theo Raeken', 'Dread Doctors'],
-    highlight: 'A divisão da matilha na T5 é considerada o arco mais tenso da série — a confiança entre os personagens chega ao limite.'
+    highlight: 'A matilha se parte. Theo só precisou explorar o que já estava rachado.'
   },
   {
-    season: 'Ghost Riders',
+    season: 'Ghost Riders', num: '6',
     year: '2016–17',
-    emoji: '🌪',
-    gradStart: '#050510',
-    gradEnd: '#08081a',
     title: 'O Caçador Selvagem Apaga Stiles',
-    threat: '⚠ Ameaça: Wild Hunt',
+    threat: 'Ameaça: Wild Hunt',
     desc: 'Os Ghost Riders da Wild Hunt apagam Stiles da realidade. Todos que o amavam esquecem que ele existiu. Scott, Lydia e Malia lutam contra memórias apagadas para salvar o melhor amigo que não conseguem lembrar. O retorno de Stiles é um dos momentos mais emocionantes da TV dos anos 2010.',
     chars: ['Stiles', 'Scott', 'Lydia', 'Malia', 'Ghost Riders', 'Liam'],
-    highlight: '"Só me lembro de que havia algo — mas não consigo lembrar o quê." O esquecimento como horror psicológico.'
+    highlight: 'O esquecimento como horror: ninguém procura quem não lembra que perdeu.'
   }
 ];
 
@@ -441,10 +388,8 @@ function buildTcinTimeline() {
   container.innerHTML = TCIN_DATA.map((d, i) => `
     <div class="tcin-card ${i === 0 ? 'active' : ''}" id="tcinCard${i}">
       <div class="tcin-visual">
-        <div class="tcin-visual-bg" style="background:linear-gradient(135deg,${d.gradStart},${d.gradEnd})">
-          <span style="filter:drop-shadow(0 0 30px rgba(200,68,10,.4))">${d.emoji}</span>
-        </div>
-        <div class="tcin-visual-overlay">
+        <div class="tcin-numeral" aria-hidden="true">${d.num}</div>
+        <div>
           <div class="tcin-season-label">${d.season}</div>
           <div class="tcin-year">${d.year}</div>
         </div>
@@ -479,11 +424,6 @@ function tcinUpdateProgress() {
   document.querySelectorAll('.tcin-dot').forEach((d, i) => {
     d.classList.toggle('active', i === tcinIdx);
   });
-  const bg = document.getElementById('tcinBg');
-  if (bg) {
-    const d = TCIN_DATA[tcinIdx];
-    bg.style.background = `radial-gradient(ellipse 60% 60% at 50% 40%, ${d.gradEnd}80, transparent 70%)`;
-  }
 }
 
 function tcinGoTo(idx) {
@@ -492,26 +432,8 @@ function tcinGoTo(idx) {
   const next = document.getElementById('tcinCard' + idx);
   if (!prev || !next) return;
 
-  const goingRight = idx > tcinIdx;
-
   prev.classList.remove('active');
-  prev.classList.add(goingRight ? 'exit-left' : 'exit-right');
-
-  next.style.transform = `translateX(${goingRight ? '60px' : '-60px'})`;
-  next.style.opacity = '0';
   next.classList.add('active');
-
-  requestAnimationFrame(() => {
-    next.style.transition = 'opacity .6s ease, transform .6s cubic-bezier(.16,1,.3,1)';
-    next.style.transform = 'translateX(0)';
-    next.style.opacity = '1';
-  });
-
-  setTimeout(() => {
-    prev.classList.remove('exit-left', 'exit-right');
-    prev.style.transform = '';
-    prev.style.opacity = '';
-  }, 650);
 
   tcinIdx = idx;
   tcinUpdateProgress();
@@ -564,9 +486,9 @@ function buildQuotes() {
       <div class="quote-text-pt">${q.pt}</div>
       <div class="quote-char">${q.char} &nbsp;·&nbsp; ${q.season}</div>
       <div class="quote-actions">
-        <button class="quote-btn" onclick="copyQuote(${i}, this)" title="Copiar frase">📋 Copiar</button>
-        <button class="quote-btn" onclick="downloadQuote(${i})" title="Baixar como imagem">⬇ Imagem</button>
-        <button class="quote-btn" onclick="shareQuote(${i})" title="Compartilhar">↗ Share</button>
+        <button class="quote-btn" onclick="copyQuote(${i}, this)" title="Copiar frase">Copiar</button>
+        <button class="quote-btn" onclick="downloadQuote(${i})" title="Baixar como imagem">Baixar imagem</button>
+        <button class="quote-btn" onclick="shareQuote(${i})" title="Compartilhar">Compartilhar</button>
       </div>
     </div>
   `).join('');
@@ -604,11 +526,11 @@ function copyQuote(idx, btn) {
   const text = `"${q.en}"\n— ${q.char}, Teen Wolf\n\n"${q.pt}"`;
   navigator.clipboard.writeText(text).then(() => {
     btn.classList.add('copied');
-    btn.textContent = '✓ Copiado';
-    showToast('Frase copiada! 🐺');
+    btn.textContent = 'Copiado';
+    showToast('Frase copiada.');
     setTimeout(() => {
       btn.classList.remove('copied');
-      btn.textContent = '📋 Copiar';
+      btn.textContent = 'Copiar';
     }, 2000);
   }).catch(() => showToast('Erro ao copiar'));
 }
@@ -669,7 +591,7 @@ function downloadQuote(idx) {
   link.download = `teenwolf-frase-${idx + 1}.png`;
   link.href = canvas.toDataURL('image/png');
   link.click();
-  showToast('Imagem baixada! 🎬');
+  showToast('Imagem salva.');
 }
 
 function wrapText(ctx, text, x, y, maxW, lineH) {
@@ -696,12 +618,13 @@ function shareQuote(idx) {
     navigator.share({ title: 'Teen Wolf Fãs', text }).catch(() => {});
   } else {
     navigator.clipboard.writeText(text);
-    showToast('Link copiado para compartilhar! 🐺');
+    showToast('Frase copiada para compartilhar.');
   }
 }
 
 /* ── INICIALIZAÇÃO ÚNICA ── */
 /* FIX: removida a redeclaração de initPage que causava override */
-window.addEventListener('load', initPage);
+document.addEventListener('DOMContentLoaded', initPage);
+document.getElementById('splash')?.addEventListener('click', e => e.currentTarget.classList.add('hide'));
 
 try { if (localStorage.getItem('tw-theme') === 'light') toggleTheme(); } catch (e) {}
