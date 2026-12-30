@@ -116,12 +116,12 @@ const DIARY = [
 
 const MAP_PINS = [
   {id:'school',l:'BHHS',x:50,y:28,c:'var(--ember)',t:'Beacon Hills High School',b:'O epicentro da vida social de Scott e Stiles. Palco de batalhas épicas, incluindo o ataque do Kanima na T2.'},
-  {id:'forest',l:'Floresta',x:22,y:52,c:'#5ecfa8',t:'Floresta de Beacon Hills',b:'Onde Scott foi mordido pelo Alfa na primeira noite. Esconde o Nemeton — a árvore druídica que serve como nexo de energia sobrenatural.'},
+  {id:'forest',l:'Floresta',x:22,y:52,c:'#B9DDE5',t:'Floresta de Beacon Hills',b:'Onde Scott foi mordido pelo Alfa na primeira noite. Esconde o Nemeton — a árvore druídica que serve como nexo de energia sobrenatural.'},
   {id:'loft',l:'Loft Hale',x:72,y:42,c:'var(--wolf2)',t:'Loft de Derek Hale',b:'Apartamento industrial de Derek. Palco de reuniões da matilha, treinos e decisões estratégicas. Ganha destaque a partir da 3ª temporada.'},
   {id:'hospital',l:'Hospital',x:62,y:66,c:'var(--ember)',t:'Beacon Hills Memorial',b:'O pai de Stiles foi internado várias vezes aqui. O hospital é frequentemente invadido por sobrenaturais — especialmente nas temporadas 2, 3 e 5.'},
   {id:'nemeton',l:'Nemeton',x:32,y:74,c:'var(--gold2)',t:'O Nemeton — Árvore Sagrada',b:'A árvore druídica sacrificial no coração da floresta. Cada ritual mágico a fortalece. Na 3ª temporada, o sacrifício feito por Scott, Stiles e Allison reativa seu poder.'},
-  {id:'argent',l:'Casa Argent',x:80,y:22,c:'#e87870',t:'Residência Argent',b:'Base de operações da família de caçadores mais poderosa de Beacon Hills. O arsenal secreto no porão foi descoberto por Scott e Stiles na T1.'},
-  {id:'sheriff',l:'Delegacia',x:45,y:55,c:'#8ab0d8',t:'Delegacia do Xerife',b:'O escritório do pai de Stiles, Noah Stilinski. Palco de investigações sobrenaturais disfarçadas de crimes convencionais ao longo de toda a série.'}
+  {id:'argent',l:'Casa Argent',x:80,y:22,c:'#A52B35',t:'Residência Argent',b:'Base de operações da família de caçadores mais poderosa de Beacon Hills. O arsenal secreto no porão foi descoberto por Scott e Stiles na T1.'},
+  {id:'sheriff',l:'Delegacia',x:45,y:55,c:'#B9DDE5',t:'Delegacia do Xerife',b:'O escritório do pai de Stiles, Noah Stilinski. Palco de investigações sobrenaturais disfarçadas de crimes convencionais ao longo de toda a série.'}
 ];
 
 const FACTS = [
@@ -546,18 +546,18 @@ function downloadQuote(idx) {
   const ctx = canvas.getContext('2d');
 
   const bg = ctx.createLinearGradient(0, 0, W, H);
-  bg.addColorStop(0, '#0d0c0a');
-  bg.addColorStop(1, '#1c1510');
+  bg.addColorStop(0, '#0D1015');
+  bg.addColorStop(1, '#0D1015');
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
 
-  ctx.strokeStyle = 'rgba(200,68,10,.4)';
+  ctx.strokeStyle = 'rgba(165,43,53,.4)';
   ctx.lineWidth = 2;
   ctx.strokeRect(28, 28, W - 56, H - 56);
 
   const lg = ctx.createLinearGradient(28, 28, W - 28, 28);
-  lg.addColorStop(0, '#c8440a');
-  lg.addColorStop(1, '#e8b860');
+  lg.addColorStop(0, '#A52B35');
+  lg.addColorStop(1, '#D5A52D');
   ctx.strokeStyle = lg;
   ctx.lineWidth = 3;
   ctx.beginPath();
@@ -565,26 +565,26 @@ function downloadQuote(idx) {
   ctx.stroke();
 
   ctx.font = '900 140px Georgia, serif';
-  ctx.fillStyle = 'rgba(200,68,10,.12)';
+  ctx.fillStyle = 'rgba(165,43,53,.12)';
   ctx.fillText('"', 50, 170);
 
   ctx.font = 'italic 700 32px Georgia, serif';
-  ctx.fillStyle = '#f0ead8';
+  ctx.fillStyle = '#F5F5F2';
   ctx.textAlign = 'center';
   wrapText(ctx, `"${q.en}"`, W / 2, 210, W - 140, 44);
 
   ctx.font = 'italic 400 20px Georgia, serif';
-  ctx.fillStyle = '#6a6050';
+  ctx.fillStyle = '#0D1015';
   ctx.textAlign = 'center';
   wrapText(ctx, q.pt, W / 2, 340, W - 140, 30);
 
   ctx.font = '700 14px monospace';
-  ctx.fillStyle = '#c8440a';
+  ctx.fillStyle = '#A52B35';
   ctx.textAlign = 'center';
   ctx.fillText(`— ${q.char.toUpperCase()}  ·  ${q.season.toUpperCase()}  ·  TEEN WOLF`, W / 2, H - 55);
 
   ctx.font = '400 11px monospace';
-  ctx.fillStyle = 'rgba(255,255,255,.15)';
+  ctx.fillStyle = 'rgba(245,245,242,.15)';
   ctx.fillText('BEACON HILLS — TEEN WOLF FÃS', W / 2, H - 32);
 
   const link = document.createElement('a');
@@ -628,3 +628,14 @@ document.addEventListener('DOMContentLoaded', initPage);
 document.getElementById('splash')?.addEventListener('click', e => e.currentTarget.classList.add('hide'));
 
 try { if (localStorage.getItem('tw-theme') === 'light') toggleTheme(); } catch (e) {}
+
+// Filtro de personagens por natureza
+document.getElementById('filtros')?.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filtros button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.char-card').forEach((card, i) => {
+    const n = CHARS[i].e.toLowerCase();
+    const tipo = /lobisomem/.test(n) ? 'lobisomem' : /^humano|^humana/.test(n) ? 'humano' : 'outros';
+    card.classList.toggle('off', !!b.dataset.f && tipo !== b.dataset.f);
+  });
+});
