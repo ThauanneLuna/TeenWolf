@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐺</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="css/style.css?v=4"/>
 </head>
 <body>
 
@@ -31,7 +31,8 @@
       <a href="#timeline-exp">Cronologia</a>
       <a href="#timeline-cinema">Saga</a>
       <a href="#personagens">Personagens</a>
-      <a href="#bastidores">Bastidores</a>
+      <a href="#bestiario">Bestiário</a>
+<a href="#bastidores">Bastidores</a>
       <a href="quizzes.html">Quizzes</a>
       <a href="#diario">Diário</a>
       <a href="#mapa">Mapa</a>
@@ -50,7 +51,8 @@
   <a href="#timeline-exp" onclick="cm()">Cronologia</a>
   <a href="#timeline-cinema" onclick="cm()">Saga</a>
   <a href="#personagens" onclick="cm()">Personagens</a>
-  <a href="#bastidores" onclick="cm()">Bastidores</a>
+  <a href="#bestiario" onclick="cm()">Bestiário</a>
+<a href="#bastidores" onclick="cm()">Bastidores</a>
   <a href="quizzes.html" onclick="cm()">Quizzes</a>
   <a href="#diario" onclick="cm()">Diário</a>
   <a href="#mapa" onclick="cm()">Mapa</a>
@@ -65,7 +67,7 @@
     <div class="hero-bg"></div>
     <div class="hero-gl" id="hgl"></div>
     <div class="hero-body">
-      <div class="hero-badge">Site Oficial dos Fãs Brasileiros</div>
+      <div class="hero-badge">Portal não oficial feito por fãs</div>
       <h1 class="hero-h1">
         <span class="outline">Teen</span> Wolf
         <span class="small">O lar dos sobrenaturais</span>
@@ -128,10 +130,11 @@
     <div class="eyebrow">Elenco</div>
     <h2 class="sh">Os <em>Personagens</em></h2>
     <p class="sl">Clique em qualquer personagem para expandir seu perfil completo.</p>
-    <div class="char-grid" id="charGrid"></div>
+    <input id="charSearch" class="char-search" type="search" placeholder="Buscar personagem, espécie ou relação" aria-label="Buscar personagem" oninput="document.querySelectorAll('.char-card').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(this.value.toLowerCase()))"><div class="char-grid" id="charGrid"></div>
   </div>
 </section>
 
+<section id="bestiario"><div class="wrap"><div class="eyebrow">Arquivo</div><h2 class="sh">Bestiário <em>Sobrenatural</em></h2><div class="cards4"><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Lobisomem</h3><p>Força, cura e sentidos aguçados</p><p><strong>Fraquezas:</strong> Acônito; barreira de cinza da montanha</p><p><strong>Relacionados:</strong> Scott, Derek, Peter, Liam</p></article><article class="card-item"><span class="ci-tag">Ser sobrenatural</span><h3>Banshee</h3><p>Pressente a morte e grita</p><p><strong>Relacionados:</strong> Lydia</p></article><article class="card-item"><span class="ci-tag">Espírito-raposa</span><h3>Kitsune</h3><p>Varia conforme o tipo</p><p><strong>Relacionados:</strong> Kira, Noshiko</p></article><article class="card-item"><span class="ci-tag">Metamorfo reptiliano</span><h3>Kanima</h3><p>Veneno paralisante; obedece a um mestre</p><p><strong>Relacionados:</strong> Jackson</p></article><article class="card-item"><span class="ci-tag">Kitsune das trevas</span><h3>Nogitsune</h3><p>Possessão e manipulação do caos</p><p><strong>Relacionados:</strong> Stiles</p></article><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Werecoyote</h3><p>Força e sentidos aguçados</p><p><strong>Relacionados:</strong> Malia</p></article></div></div></section>
 <!-- BASTIDORES -->
 <section id="bastidores">
   <div class="wrap">
@@ -147,7 +150,7 @@
   <div class="wrap">
     <div class="eyebrow">Registros Secretos</div>
     <h2 class="sh">Diário de <em>Beacon Hills</em></h2>
-    <p class="sl">Anotações e relatos encontrados nos arquivos confidenciais da cidade.</p>
+    <p class="sl">Registros ficcionais criados por fãs, inspirados na série. Não são falas oficiais.</p>
     <div class="diary-feed" id="diaryFeed"></div>
   </div>
 </section>
@@ -186,7 +189,7 @@
     <p class="sl">Detalhes que os criadores esconderam e que poucos fãs perceberam.</p>
     <div class="fact-hero">
       <div class="fact-label">Você Sabia?</div>
-      <div class="fact-num" id="factNum">Fato 1 / 12</div>
+      <div class="fact-num" id="factNum">Fato 1 / 7</div>
       <div class="fact-text" id="factText">Carregando…</div>
       <div class="fact-nav">
         <button class="btn btn-o" style="padding:10px 20px" onclick="prevFact()">Anterior</button>
@@ -261,6 +264,6 @@
 <div class="cursor" id="cursor"></div>
 <canvas id="quoteCanvas" style="display:none"></canvas>
 
-<script src="script.js"></script>
+<script src="js/script.js?v=4"></script>
 </body>
 </html>
