@@ -71,7 +71,6 @@ Tudo apresentado através de uma identidade visual **cinematográfica, misterios
 | 🗺️ **Mapa Interativo** | Locais importantes de Beacon Hills |
 | 🧩 **Quizzes** | Experiências interativas para os fãs |
 | ✨ **Easter Eggs** | Segredos e referências escondidas |
-| 🖱️ **Cursor Personalizado** | Cursor temático |
 | 🎬 **Design Cinematográfico** | Atmosfera inspirada na série |
 
 ---

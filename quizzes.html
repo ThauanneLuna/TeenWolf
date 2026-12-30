@@ -4,16 +4,17 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Teen Wolf Fãs — Quizzes</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230d0c0a'/><path d='M7 7l5 8 4-4 4 4 5-8-2 13-7 7-7-7z' fill='none' stroke='%23c8440a' stroke-width='1.5'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css?v=4"/>
+<link rel="stylesheet" href="css/style.css?v=5"/>
 </head>
 <body>
 
 <!-- NAV -->
 <nav id="nav">
   <div class="nav-inner">
-    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Abrir menu"><svg width="22" height="14" viewBox="0 0 22 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M0 1h22M0 7h22M6 13h16"/></svg></button>
     <div class="nav-logo"><span class="w">Teen</span><span>Wolf</span></div>
     <div class="nav-links">
       <a href="index.html">Home</a>
@@ -48,67 +49,22 @@
 <!-- QUIZZES -->
 <section id="quizzes" style="min-height:100vh">
   <div class="wrap">
-    <div class="eyebrow">Interatividade</div>
+    <div class="eyebrow">Pasta BH-Q / Interrogatório</div>
     <h1 class="sh">Quizzes <em>&amp;</em> Desafios</h1>
     <p class="sl">Seis quizzes sobre memória, personagens, mitologia e decisões em Beacon Hills.</p>
 
     <div class="quiz-shell">
-      <div class="quiz-sidebar">
-        <div class="qs-title">Escolha o quiz</div>
-        <button class="qsb on" onclick="loadQuiz('trivia')" id="btn-trivia">
-          <span class="qsb-info">
-            <span class="qsb-name">Trivia Completo</span>
-            <span class="qsb-sub">20 perguntas</span>
-          </span>
-          <span class="qsb-pill pill-hard">Hard</span>
-        </button>
-        <button class="qsb" onclick="loadQuiz('personagens')" id="btn-personagens">
-          <span class="qsb-info">
-            <span class="qsb-name">Personagens</span>
-            <span class="qsb-sub">12 perguntas</span>
-          </span>
-          <span class="qsb-pill pill-med">Médio</span>
-        </button>
-        <button class="qsb" onclick="loadQuiz('sobrenatural')" id="btn-sobrenatural">
-          <span class="qsb-info">
-            <span class="qsb-name">Sobrenatural</span>
-            <span class="qsb-sub">10 perguntas</span>
-          </span>
-          <span class="qsb-pill pill-med">Médio</span>
-        </button>
-        <button class="qsb" onclick="loadQuiz('bastidores')" id="btn-bastidores">
-          <span class="qsb-info">
-            <span class="qsb-name">Bastidores</span>
-            <span class="qsb-sub">10 perguntas</span>
-          </span>
-          <span class="qsb-pill pill-easy">Fácil</span>
-        </button>
-        <button class="qsb" onclick="loadQuiz('char')" id="btn-char">
-          <span class="qsb-info">
-            <span class="qsb-name">Qual personagem sou?</span>
-            <span class="qsb-sub">Personalidade</span>
-          </span>
-          <span class="qsb-pill pill-fun">Fun</span>
-        </button>
-        <button class="qsb" onclick="loadQuiz('ranking')" id="btn-ranking">
-          <span class="qsb-info">
-            <span class="qsb-name">Placar Geral</span>
-            <span class="qsb-sub">Ranking de fãs</span>
-          </span>
-        </button>
-      </div>
+      <div class="quiz-sidebar"></div>
       <div class="quiz-main" id="quizMain"></div>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>Feito com muito amor pela comunidade &nbsp;<span>Teen Wolf Fãs</span>&nbsp; — Site não oficial</p>
-  <p style="margin-top:7px;font-size:.52rem">Todos os direitos de Teen Wolf pertencem à MTV e Paramount Pictures</p>
+  <p>Teen Wolf Fãs. Arquivo não oficial, mantido por fãs.</p>
+  <p>Teen Wolf e seus personagens pertencem à MTV e à Paramount Pictures.</p>
 </footer>
-
-  <img src="cursorwolf.png" class="cursor" id="cursor">
-<script src="js/script.js?v=4"></script>
-<script src="js/quiz.js?v=4"></script>
+<script src="js/script.js?v=5"></script>
+<script src="js/quiz.js?v=5"></script>
 </body>
 </html>

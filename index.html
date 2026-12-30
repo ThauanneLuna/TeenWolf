@@ -4,26 +4,24 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Teen Wolf Fãs — Beacon Hills</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐺</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230d0c0a'/><path d='M7 7l5 8 4-4 4 4 5-8-2 13-7 7-7-7z' fill='none' stroke='%23c8440a' stroke-width='1.5'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css?v=4"/>
+<link rel="stylesheet" href="css/style.css?v=5"/>
 </head>
 <body>
 
 <!-- SPLASH -->
 <div id="splash">
-  <div class="sp-eyebrow">Bem-vindo a</div>
-  <div class="sp-wolf">TW</div>
+  <div class="sp-eyebrow">Condado de Beacon, Califórnia</div>
   <div class="sp-title">Beacon Hills</div>
-  <div class="sp-sub">Entre no mundo sobrenatural…</div>
-  <div class="sp-bar"><div class="sp-fill"></div></div>
+  <div class="sp-sub">Toque para abrir o arquivo</div>
 </div>
 
 <!-- NAV -->
 <nav id="nav">
   <div class="nav-inner">
-    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Abrir menu"><svg width="22" height="14" viewBox="0 0 22 14" stroke="currentColor" fill="none" aria-hidden="true"><path d="M0 1h22M0 7h22M6 13h16"/></svg></button>
     <div class="nav-logo"><span class="w">Teen</span><span>Wolf</span></div>
     <div class="nav-links">
       <a href="#home" class="active">Home</a>
@@ -62,20 +60,18 @@
 </div>
 
 <!-- HOME -->
-<section id="home" style="padding-top:0;min-height:100vh">
+<section id="home">
   <div class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-gl" id="hgl"></div>
     <div class="hero-body">
       <div class="hero-badge">Portal não oficial feito por fãs</div>
       <h1 class="hero-h1">
         <span class="outline">Teen</span> Wolf
-        <span class="small">O lar dos sobrenaturais</span>
+        <span class="small">A cidade não dorme na lua cheia</span>
       </h1>
-      <p class="hero-desc">Mergulhe no universo de Beacon Hills — personagens, quizzes, bastidores e muito mais aguardam por você.</p>
+      <p class="hero-desc">Seis temporadas de desaparecimentos, mordidas e ataques que a delegacia não soube explicar. Reunimos o que sobrou.</p>
       <div class="hero-cta">
-        <a href="#serie" class="btn btn-f">Explorar a série</a>
-        <a href="quizzes.html" class="btn btn-o">Fazer os quizzes</a>
+        <a href="#serie" class="btn btn-f">Abrir o dossiê</a>
+        <a href="quizzes.html" class="btn btn-o">Responder aos quizzes</a>
       </div>
     </div>
     <div class="hero-stats">
@@ -91,12 +87,11 @@
 <!-- SÉRIE -->
 <section id="serie">
   <div class="wrap">
-    <div class="eyebrow">Universo</div>
+    <div class="eyebrow">BH-01 / Dossiê da série</div>
     <h2 class="sh">Sobre a <em>Série</em></h2>
-    <p class="sl">A história de Scott McCall, um adolescente comum que descobre o lado sobrenatural de Beacon Hills após ser mordido por um lobisomem.</p>
+    <p class="sl">Scott McCall entrou na floresta atrás de um corpo. Saiu de lá com uma mordida.</p>
     <div class="cards4" id="aboutCards"></div>
-    <div class="eyebrow" style="margin-top:8px">Cronologia</div>
-    <h3 class="sh" style="font-size:1.7rem">Linha do <em>Tempo</em></h3>
+    <h3 class="sh" id="timeline-exp">Linha do <em>tempo</em></h3>
     <div class="tl" id="timeline"></div>
   </div>
 </section>
@@ -104,12 +99,12 @@
 <!-- TIMELINE CINEMATOGRÁFICA -->
 <section id="timeline-cinema">
   <div class="wrap">
-    <div class="eyebrow">Cronologia Completa</div>
+    <div class="eyebrow">BH-02 / Ocorrências por arco</div>
     <h2 class="sh">A Saga de <em>Beacon Hills</em></h2>
-    <p class="sl">Cada arco que definiu a série — do primeiro uivo ao confronto final.</p>
+    <p class="sl">O que atacou a cidade, quando, e quem estava por perto.</p>
   </div>
 
-  <div class="tcin-bg" id="tcinBg"></div>
+  
 
   <div class="tcin-track-wrap">
     <div class="tcin-progress-line">
@@ -117,9 +112,9 @@
     </div>
     <div class="tcin-cards" id="tcinCards"></div>
     <div class="tcin-nav">
-      <button class="tcin-btn" id="tcinPrev" onclick="tcinGo(-1)">&#8592;</button>
+      <button class="tcin-btn" id="tcinPrev" onclick="tcinGo(-1)">Anterior</button>
       <div class="tcin-dots" id="tcinDots"></div>
-      <button class="tcin-btn" id="tcinNext" onclick="tcinGo(1)">&#8594;</button>
+      <button class="tcin-btn" id="tcinNext" onclick="tcinGo(1)">Próximo</button>
     </div>
   </div>
 </section>
@@ -127,20 +122,20 @@
 <!-- PERSONAGENS -->
 <section id="personagens">
   <div class="wrap">
-    <div class="eyebrow">Elenco</div>
+    <div class="eyebrow">BH-03 / Pessoas de interesse</div>
     <h2 class="sh">Os <em>Personagens</em></h2>
-    <p class="sl">Clique em qualquer personagem para expandir seu perfil completo.</p>
+    <p class="sl">Abra uma ficha para ler habilidades, relações e histórico.</p>
     <input id="charSearch" class="char-search" type="search" placeholder="Buscar personagem, espécie ou relação" aria-label="Buscar personagem" oninput="document.querySelectorAll('.char-card').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(this.value.toLowerCase()))"><div class="char-grid" id="charGrid"></div>
   </div>
 </section>
 
-<section id="bestiario"><div class="wrap"><div class="eyebrow">Arquivo</div><h2 class="sh">Bestiário <em>Sobrenatural</em></h2><div class="cards4"><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Lobisomem</h3><p>Força, cura e sentidos aguçados</p><p><strong>Fraquezas:</strong> Acônito; barreira de cinza da montanha</p><p><strong>Relacionados:</strong> Scott, Derek, Peter, Liam</p></article><article class="card-item"><span class="ci-tag">Ser sobrenatural</span><h3>Banshee</h3><p>Pressente a morte e grita</p><p><strong>Relacionados:</strong> Lydia</p></article><article class="card-item"><span class="ci-tag">Espírito-raposa</span><h3>Kitsune</h3><p>Varia conforme o tipo</p><p><strong>Relacionados:</strong> Kira, Noshiko</p></article><article class="card-item"><span class="ci-tag">Metamorfo reptiliano</span><h3>Kanima</h3><p>Veneno paralisante; obedece a um mestre</p><p><strong>Relacionados:</strong> Jackson</p></article><article class="card-item"><span class="ci-tag">Kitsune das trevas</span><h3>Nogitsune</h3><p>Possessão e manipulação do caos</p><p><strong>Relacionados:</strong> Stiles</p></article><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Werecoyote</h3><p>Força e sentidos aguçados</p><p><strong>Relacionados:</strong> Malia</p></article></div></div></section>
+<section id="bestiario"><div class="wrap"><div class="eyebrow">BH-04 / Fichas de campo</div><h2 class="sh">Bestiário <em>Sobrenatural</em></h2><div class="cards4"><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Lobisomem</h3><p>Força, cura e sentidos aguçados</p><p><strong>Fraquezas:</strong> Acônito; barreira de cinza da montanha</p><p><strong>Relacionados:</strong> Scott, Derek, Peter, Liam</p></article><article class="card-item"><span class="ci-tag">Ser sobrenatural</span><h3>Banshee</h3><p>Pressente a morte e grita</p><p><strong>Relacionados:</strong> Lydia</p></article><article class="card-item"><span class="ci-tag">Espírito-raposa</span><h3>Kitsune</h3><p>Varia conforme o tipo</p><p><strong>Relacionados:</strong> Kira, Noshiko</p></article><article class="card-item"><span class="ci-tag">Metamorfo reptiliano</span><h3>Kanima</h3><p>Veneno paralisante; obedece a um mestre</p><p><strong>Relacionados:</strong> Jackson</p></article><article class="card-item"><span class="ci-tag">Kitsune das trevas</span><h3>Nogitsune</h3><p>Possessão e manipulação do caos</p><p><strong>Relacionados:</strong> Stiles</p></article><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Werecoyote</h3><p>Força e sentidos aguçados</p><p><strong>Relacionados:</strong> Malia</p></article></div></div></section>
 <!-- BASTIDORES -->
 <section id="bastidores">
   <div class="wrap">
-    <div class="eyebrow">Behind the Scenes</div>
+    <div class="eyebrow">BH-05 / Produção</div>
     <h2 class="sh">Bastidores <em>&amp;</em> Atores</h2>
-    <p class="sl">Curiosidades, entrevistas e segredos das gravações que poucos fãs conhecem.</p>
+    <p class="sl">O elenco e o que aconteceu fora do quadro.</p>
     <div class="bast-grid" id="bastGrid"></div>
   </div>
 </section>
@@ -148,9 +143,9 @@
 <!-- DIÁRIO -->
 <section id="diario">
   <div class="wrap">
-    <div class="eyebrow">Registros Secretos</div>
+    <div class="eyebrow">BH-06 / Recortes apreendidos</div>
     <h2 class="sh">Diário de <em>Beacon Hills</em></h2>
-    <p class="sl">Registros ficcionais criados por fãs, inspirados na série. Não são falas oficiais.</p>
+    <p class="sl">Páginas soltas escritas por fãs. Ficção, não são falas oficiais.</p>
     <div class="diary-feed" id="diaryFeed"></div>
   </div>
 </section>
@@ -158,14 +153,14 @@
 <!-- MAPA -->
 <section id="mapa">
   <div class="wrap">
-    <div class="eyebrow">Cartografia</div>
+    <div class="eyebrow">BH-07 / Levantamento de área</div>
     <h2 class="sh">Mapa de <em>Beacon Hills</em></h2>
-    <p class="sl">Clique nos pontos para descobrir curiosidades de cada local da série.</p>
+    <p class="sl">Toque num marcador para ler o que aconteceu ali.</p>
     <div class="map-wrap">
       <div class="map-area" id="mapArea">
         <div id="mapPins"></div>
         <div class="map-popup" id="mapPopup">
-          <button class="mp-close" onclick="closePopup()">&#10005;</button>
+          <button class="mp-close" onclick="closePopup()">Fechar</button>
           <div class="mp-title" id="popTitle"></div>
           <div class="mp-body" id="popBody"></div>
         </div>
@@ -184,13 +179,13 @@
 <!-- CURIOSIDADES -->
 <section id="curiosidades">
   <div class="wrap">
-    <div class="eyebrow">Fun Facts</div>
+    <div class="eyebrow">BH-08 / Notas à margem</div>
     <h2 class="sh">Curiosidades <em>&amp;</em> Easter Eggs</h2>
-    <p class="sl">Detalhes que os criadores esconderam e que poucos fãs perceberam.</p>
+    <p class="sl">Símbolos, cores e decisões de produção fáceis de perder.</p>
     <div class="fact-hero">
       <div class="fact-label">Você Sabia?</div>
       <div class="fact-num" id="factNum">Fato 1 / 7</div>
-      <div class="fact-text" id="factText">Carregando…</div>
+      <div class="fact-text" id="factText">Teen Wolf foi criada por Jeff Davis e é baseada livremente no filme de 1985.</div>
       <div class="fact-nav">
         <button class="btn btn-o" style="padding:10px 20px" onclick="prevFact()">Anterior</button>
         <button class="btn btn-f" style="padding:10px 20px" onclick="nextFact()">Próxima</button>
@@ -203,13 +198,13 @@
 <!-- FRASES ICÔNICAS -->
 <section id="frases">
   <div class="wrap">
-    <div class="eyebrow">Palavras que marcaram</div>
+    <div class="eyebrow">BH-09 / Depoimentos</div>
     <h2 class="sh">Frases <em>Icônicas</em></h2>
-    <p class="sl">As falas que definiram personagens, temporadas e uma geração inteira de fãs.</p>
+    <p class="sl">Ditas no vestiário, na floresta e na sala do Deaton.</p>
     <div class="quotes-grid" id="quotesGrid"></div>
     <div class="quotes-nav">
-      <button class="quote-btn" onclick="moveQuotes(-1)" aria-label="Frase anterior">← Anterior</button>
-      <button class="quote-btn" onclick="moveQuotes(1)" aria-label="Próxima frase">Próxima →</button>
+      <button class="quote-btn" onclick="moveQuotes(-1)" aria-label="Frase anterior">Anterior</button>
+      <button class="quote-btn" onclick="moveQuotes(1)" aria-label="Próxima frase">Próxima</button>
     </div>
   </div>
 </section>
@@ -217,53 +212,41 @@
 <!-- CONTATO -->
 <section id="contato">
   <div class="wrap">
-    <div class="eyebrow">Comunidade</div>
+    <div class="eyebrow">BH-10 / Canais oficiais</div>
     <h2 class="sh">Entre em <em>Contato</em></h2>
-    <p class="sl">Siga as redes oficiais de Teen Wolf e continue conectado ao universo de Beacon Hills.</p>
-    <div class="contact-grid">
+    <p class="sl">Os perfis oficiais da série e da MTV.</p>
+    <div class="contact">
       <div>
         <div class="c-lbl">Redes sociais</div>
         <div class="c-social">
           <a href="https://instagram.com/mtvteenwolf" target="_blank" class="social-link">
-            <span class="si">📸</span>
+            <span class="si">IG</span>
             <div><div class="sn">Instagram</div><div class="sh2">@mtvteenwolf</div></div>
           </a>
           <a href="https://www.tiktok.com/@mtvteenwolf" target="_blank" class="social-link">
-            <span class="si">🎵</span>
+            <span class="si">TT</span>
             <div><div class="sn">TikTok</div><div class="sh2">@mtvteenwolf</div></div>
           </a>
           <a href="https://x.com/MTVteenwolf" target="_blank" class="social-link">
-            <span class="si">🐦</span>
+            <span class="si">X</span>
             <div><div class="sn">Twitter (X)</div><div class="sh2">@MTVteenwolf</div></div>
           </a>
           <a href="https://www.youtube.com/@MTV" target="_blank" class="social-link">
-            <span class="si">▶️</span>
+            <span class="si">YT</span>
             <div><div class="sn">YouTube</div><div class="sh2">MTV</div></div>
           </a>
         </div>
       </div>
-      <div></div>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>Feito com muito amor pela comunidade &nbsp;<span>Teen Wolf Fãs</span>&nbsp; — Site não oficial</p>
-  <p style="margin-top:7px;font-size:.52rem">Todos os direitos de Teen Wolf pertencem à MTV e Paramount Pictures</p>
+  <p>Teen Wolf Fãs. Arquivo não oficial, mantido por fãs.</p>
+  <p>Teen Wolf e seus personagens pertencem à MTV e à Paramount Pictures.</p>
 </footer>
-
-<script>
-  window.addEventListener('load', () => {
-    setTimeout(() => {
-      document.getElementById('splash').classList.add('hide');
-    }, 2800);
-  });
-</script>
-
-<!-- FIX: cursor já declarado no HTML, não duplicado via JS -->
-<div class="cursor" id="cursor"></div>
 <canvas id="quoteCanvas" style="display:none"></canvas>
 
-<script src="js/script.js?v=4"></script>
+<script src="js/script.js?v=5"></script>
 </body>
 </html>
