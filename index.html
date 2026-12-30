@@ -4,10 +4,10 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Teen Wolf Fãs — Beacon Hills</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230d0c0a'/><path d='M7 7l5 8 4-4 4 4 5-8-2 13-7 7-7-7z' fill='none' stroke='%23c8440a' stroke-width='1.5'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230D1015'/><path d='M7 7l5 8 4-4 4 4 5-8-2 13-7 7-7-7z' fill='none' stroke='%23A52B35' stroke-width='1.5'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/style.css?v=5"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Big+Shoulders+Display:wght@800;900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css?v=8"/>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
       <div class="hero-badge">Portal não oficial feito por fãs</div>
       <h1 class="hero-h1">
         <span class="outline">Teen</span> Wolf
-        <span class="small">A cidade não dorme na lua cheia</span>
+        <span class="small">Every story has a secret</span>
       </h1>
       <p class="hero-desc">Seis temporadas de desaparecimentos, mordidas e ataques que a delegacia não soube explicar. Reunimos o que sobrou.</p>
       <div class="hero-cta">
@@ -90,7 +90,8 @@
     <div class="eyebrow">BH-01 / Dossiê da série</div>
     <h2 class="sh">Sobre a <em>Série</em></h2>
     <p class="sl">Scott McCall entrou na floresta atrás de um corpo. Saiu de lá com uma mordida.</p>
-    <div class="cards4" id="aboutCards"></div>
+    <figure class="still tall"><img src="img/elenco.jpg" alt="Elenco de Teen Wolf reunido em foto em preto e branco" loading="lazy" style="object-position:50% 40%"/><figcaption>O elenco, fora de cena</figcaption></figure>
+<div class="cards4" id="aboutCards"></div>
     <h3 class="sh" id="timeline-exp">Linha do <em>tempo</em></h3>
     <div class="tl" id="timeline"></div>
   </div>
@@ -106,7 +107,8 @@
 
   
 
-  <div class="tcin-track-wrap">
+  <figure class="still "><img src="img/escola.jpg" alt="Fachada da Beacon Hills High School" loading="lazy" style="object-position:center"/><figcaption>Beacon Hills High School, onde quase tudo começa</figcaption></figure>
+<div class="tcin-track-wrap">
     <div class="tcin-progress-line">
       <div class="tcin-progress-fill" id="tcinFill"></div>
     </div>
@@ -125,18 +127,31 @@
     <div class="eyebrow">BH-03 / Pessoas de interesse</div>
     <h2 class="sh">Os <em>Personagens</em></h2>
     <p class="sl">Abra uma ficha para ler habilidades, relações e histórico.</p>
-    <input id="charSearch" class="char-search" type="search" placeholder="Buscar personagem, espécie ou relação" aria-label="Buscar personagem" oninput="document.querySelectorAll('.char-card').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(this.value.toLowerCase()))"><div class="char-grid" id="charGrid"></div>
+    <div class="filtros" id="filtros"><button aria-pressed="true" data-f="">Todos</button><button aria-pressed="false" data-f="lobisomem">Lobisomens</button><button aria-pressed="false" data-f="humano">Humanos</button><button aria-pressed="false" data-f="outros">Outras naturezas</button></div><input id="charSearch" class="char-search" type="search" placeholder="Buscar personagem, espécie ou relação" aria-label="Buscar personagem" oninput="document.querySelectorAll('.char-card').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(this.value.toLowerCase()))"><div class="char-grid" id="charGrid"></div>
   </div>
 </section>
 
-<section id="bestiario"><div class="wrap"><div class="eyebrow">BH-04 / Fichas de campo</div><h2 class="sh">Bestiário <em>Sobrenatural</em></h2><div class="cards4"><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Lobisomem</h3><p>Força, cura e sentidos aguçados</p><p><strong>Fraquezas:</strong> Acônito; barreira de cinza da montanha</p><p><strong>Relacionados:</strong> Scott, Derek, Peter, Liam</p></article><article class="card-item"><span class="ci-tag">Ser sobrenatural</span><h3>Banshee</h3><p>Pressente a morte e grita</p><p><strong>Relacionados:</strong> Lydia</p></article><article class="card-item"><span class="ci-tag">Espírito-raposa</span><h3>Kitsune</h3><p>Varia conforme o tipo</p><p><strong>Relacionados:</strong> Kira, Noshiko</p></article><article class="card-item"><span class="ci-tag">Metamorfo reptiliano</span><h3>Kanima</h3><p>Veneno paralisante; obedece a um mestre</p><p><strong>Relacionados:</strong> Jackson</p></article><article class="card-item"><span class="ci-tag">Kitsune das trevas</span><h3>Nogitsune</h3><p>Possessão e manipulação do caos</p><p><strong>Relacionados:</strong> Stiles</p></article><article class="card-item"><span class="ci-tag">Metamorfo</span><h3>Werecoyote</h3><p>Força e sentidos aguçados</p><p><strong>Relacionados:</strong> Malia</p></article></div></div></section>
+<section id="bestiario"><div class="wrap"><div class="eyebrow">BH-04 / Fichas de campo</div><h2 class="sh">Bestiário <em>Sobrenatural</em></h2><div class="cards4"><article class="card-item"><img src="img/lobisomem.jpg" alt="Lobisomem" loading="lazy" style="object-position:50% 40%"/><span class="ci-tag">Metamorfo</span><h3>Lobisomem</h3><p>Força, cura e sentidos aguçados</p><p><strong>Fraquezas:</strong> Acônito; barreira de cinza da montanha</p><p><strong>Relacionados:</strong> Scott, Derek, Peter, Liam</p></article>
+<article class="card-item"><img src="img/lobo_demonio.jpg" alt="Lobo Demoníaco" loading="lazy" style="object-position:50% 40%"/><span class="ci-tag">Alfa</span><h3>Lobo Demoníaco</h3><p>Forma de Deucalion, muito mais forte que a de um Alfa comum</p><p><strong>Relacionados:</strong> Deucalion, a Alcateia de Alfas</p></article>
+<article class="card-item"><img src="img/kanima.jpg" alt="Kanima" loading="lazy" style="object-position:75% 50%"/><span class="ci-tag">Metamorfo reptiliano</span><h3>Kanima</h3><p>Veneno paralisante; obedece a um mestre</p><p><strong>Relacionados:</strong> Jackson</p></article>
+<article class="card-item"><img src="img/nogitsune.jpg" alt="Nogitsune" loading="lazy" style="object-position:50% 25%"/><span class="ci-tag">Kitsune das trevas</span><h3>Nogitsune</h3><p>Possessão e manipulação do caos</p><p><strong>Relacionados:</strong> Stiles</p></article>
+<article class="card-item"><img src="img/oni.jpg" alt="Oni" loading="lazy" style="object-position:55% 50%"/><span class="ci-tag">Espírito guerreiro</span><h3>Oni</h3><p>Lutadores com espadas que caçam espíritos das trevas</p><p><strong>Relacionados:</strong> Noshiko, Kira</p></article>
+<article class="card-item"><img src="img/cavaleiro.jpg" alt="Cavaleiro Fantasma" loading="lazy" style="object-position:50% 40%"/><span class="ci-tag">Caçada Selvagem</span><h3>Cavaleiro Fantasma</h3><p>Leva pessoas e apaga a lembrança delas</p><p><strong>Relacionados:</strong> Stiles</p></article>
+<article class="card-item"><img src="img/werejaguar.jpg" alt="Werejaguar" loading="lazy" style="object-position:50% 30%"/><span class="ci-tag">Metamorfo</span><h3>Werejaguar</h3><p>Força, garras e agilidade felina</p><p><strong>Relacionados:</strong> Kate Argent</p></article>
+<article class="card-item"><img src="img/berserker.jpg" alt="Berserker" loading="lazy" style="object-position:72% 50%"/><span class="ci-tag">Guerreiro animal</span><h3>Berserker</h3><p>Força bruta sob a armadura de ossos</p><p><strong>Relacionados:</strong> Kate Argent</p></article>
+<article class="card-item"><img src="img/banshee.jpg" alt="Banshee" loading="lazy" style="object-position:50% 30%"/><div class="cenas"><img src="img/banshee2.jpg" alt="Banshee, cena 2" loading="lazy"/></div><span class="ci-tag">Ser sobrenatural</span><h3>Banshee</h3><p>Pressente a morte e grita</p><p><strong>Relacionados:</strong> Lydia</p></article>
+<article class="card-item"><img src="img/kitsune.jpg" alt="Kitsune" loading="lazy" style="object-position:50% 40%"/><div class="cenas"><img src="img/kitsune2.jpg" alt="Kitsune, cena 2" loading="lazy"/><img src="img/kitsune3.jpg" alt="Kitsune, cena 3" loading="lazy"/></div><span class="ci-tag">Espírito-raposa</span><h3>Kitsune</h3><p>Varia conforme o tipo</p><p><strong>Relacionados:</strong> Kira, Noshiko</p></article>
+<article class="card-item"><img src="img/werecoyote.gif" alt="Werecoyote" loading="lazy" style="object-position:45% 40%"/><div class="cenas"><img src="img/werecoyote2.jpg" alt="Werecoyote, cena 2" loading="lazy"/><img src="img/werecoyote3.jpg" alt="Werecoyote, cena 3" loading="lazy"/></div><span class="ci-tag">Metamorfo</span><h3>Werecoyote</h3><p>Força e sentidos aguçados</p><p><strong>Relacionados:</strong> Malia</p></article>
+</div></div></section>
 <!-- BASTIDORES -->
 <section id="bastidores">
   <div class="wrap">
     <div class="eyebrow">BH-05 / Produção</div>
     <h2 class="sh">Bastidores <em>&amp;</em> Atores</h2>
     <p class="sl">O elenco e o que aconteceu fora do quadro.</p>
-    <div class="bast-grid" id="bastGrid"></div>
+    <div class="duo"><figure class="still "><img src="img/bastidores.jpg" alt="Dylan O’Brien e Tyler Posey em cadeiras no set" loading="lazy" style="object-position:center"/><figcaption>Entrevista no set</figcaption></figure>
+<figure class="still "><img src="img/patio.jpg" alt="Elenco sentado no pátio durante as gravações" loading="lazy" style="object-position:50% 60%"/><figcaption>Intervalo no pátio</figcaption></figure>
+</div><div class="bast-grid" id="bastGrid"></div>
   </div>
 </section>
 
@@ -156,7 +171,8 @@
     <div class="eyebrow">BH-07 / Levantamento de área</div>
     <h2 class="sh">Mapa de <em>Beacon Hills</em></h2>
     <p class="sl">Toque num marcador para ler o que aconteceu ali.</p>
-    <div class="map-wrap">
+    <figure class="still "><img src="img/placa.jpg" alt="Placa da Beacon Hills High School" loading="lazy" style="object-position:center"/><figcaption>Est. 1941</figcaption></figure>
+<div class="map-wrap">
       <div class="map-area" id="mapArea">
         <div id="mapPins"></div>
         <div class="map-popup" id="mapPopup">
@@ -168,14 +184,15 @@
       <div class="map-legend">
         <div class="leg-item"><div class="leg-dot" style="background:var(--ember)"></div>Principais</div>
         <div class="leg-item"><div class="leg-dot" style="background:var(--wolf2)"></div>Sobrenatural</div>
-        <div class="leg-item"><div class="leg-dot" style="background:#5ecfa8"></div>Refúgio</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#B9DDE5"></div>Refúgio</div>
         <div class="leg-item"><div class="leg-dot" style="background:var(--gold2)"></div>Místico</div>
-        <div class="leg-item"><div class="leg-dot" style="background:#8ab0d8"></div>Autoridade</div>
+        <div class="leg-item"><div class="leg-dot" style="background:#B9DDE5"></div>Autoridade</div>
       </div>
     </div>
   </div>
 </section>
 
+<figure class="still roscoe"><img src="img/jeep.jpg" alt="O Jeep azul de Stiles na estrada" loading="lazy" style="object-position:50% 65%"/><figcaption>Roscoe</figcaption></figure>
 <!-- CURIOSIDADES -->
 <section id="curiosidades">
   <div class="wrap">
@@ -247,6 +264,6 @@
 </footer>
 <canvas id="quoteCanvas" style="display:none"></canvas>
 
-<script src="js/script.js?v=5"></script>
+<script src="js/script.js?v=8"></script>
 </body>
 </html>
